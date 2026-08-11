@@ -1,0 +1,297 @@
+* {
+        margin: 0px;
+        font-family:Arial, Helvetica, sans-serif ;
+    }
+    #logocover {
+      height: 36px;
+      background-color: #333;
+      display: flex;
+    }
+.first {
+  background-color:#f5f5f5;
+}
+#firstspace {
+  width: 60px;
+}
+#firstlogo {
+  width: 40px;
+  background-image: url(jordonlogo.png);
+  background-size:contain;
+  background-repeat: no-repeat;
+}
+#fwideSpace {
+  width: 70vw;
+}
+#felements {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 30vw;
+}
+.firstFourElements {
+  border-right: 2px solid black;
+  padding-left: 10px;
+  padding-right: 10px;
+  font-size: 13px;
+  color: #000000;
+}
+#firstlastspace {
+  width: 60px;
+}
+/* Nav bar starting*/
+#navbarBase {
+  height: 60px;
+  background-color: #ffffff;
+  display: flex;
+  border: 1px solid black;
+
+}
+.navElement {
+}
+#nikelogo {
+  width: 10vw;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+#nikelogoimage {
+  height: 100%;
+  width: 40%;
+}
+#navspace {
+  width: 25vw;
+}
+#navElementdiff {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 30vw;
+  justify-content: space-between;
+}
+.navElementlink {
+  font-size: 90%;
+}
+#navspace2 {
+  width: 10vw;
+}
+
+#navBtns {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  width: 25vw;
+}
+#searchform {
+  background-color: #f5f5f5;
+  height: 60%;
+  width: 40%;
+  border-radius: 20px; 
+  margin-left: 20px; 
+}
+#searchbtn {
+  background-color: #f5f5f5;
+  border-radius: 50%;
+  aspect-ratio: 1/1;
+  height: 100%;
+  border: none;
+}
+#searchbox {
+  background-color:#f5f5f5;
+  height: 90%;
+  border: none;
+  width: 50%; 
+  font-size: 0.8em;
+}
+#hearticon {
+  font-size: 24px;
+}
+#bagicon {
+  font-size: 24px;
+  margin-right: 80px;
+}
+#navExtension {
+  height: 60px;
+  background-color: #f5f5f5;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-evenly;
+}
+
+#imageWindow {
+  height: fit-content;
+  width: 100%;
+  display: flex;
+}
+#image1 {
+  height: 70vh;
+  width: 50vw;
+  background-image: url(image1.png);
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+#image2 {
+  height: 70vh;
+  width: 50vw;
+  background-image: url(image2.png);
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+#sabrina {
+  text-align: center;
+}
+#hoopers {
+  text-align: center;
+  font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+  font-weight: 800;
+  font-size: 3em;
+}
+#build {
+  text-align: center;
+}
+#shopBtn {
+  display: flex;
+  justify-content: center;
+}
+#shopBtnDIV {
+  background-color: #000000;
+  color: #ccc;
+  font-size: 18px;
+  border-radius: 30px;
+  width: 7vw;
+  height: 5vh;
+}
+
+#featuringBox {
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  flex-wrap: wrap;
+}
+#redimg {
+  width: 50%;
+  height: 50%;
+  background-image: url(red005.png);
+  background-size: cover;
+}
+
+#shoe {
+  width: 50%;
+  height: 50%;
+  background-image: url(shoes2.png);
+  background-size: cover;
+}
+#kid {
+width: 50%;
+  height: 50%;
+  background-image: url(kid.png);
+  background-size: cover;
+}
+#blueshoes {
+width: 50%;
+  height: 50%;
+  background-image: url(shoe3.png);
+  background-size: cover;
+}
+/*SLIDING WINDOW*/
+.slider-container {
+      display: flex;
+      overflow-x: auto;
+      scroll-snap-type: x mandatory;
+      -webkit-overflow-scrolling: touch;
+      width: 100%;
+      max-width: 100vw;
+      height: 300px;
+      border: 2px solid #333;
+    }
+
+    .slide {
+      flex: 0 0 25%;
+      scroll-snap-align: start;
+      background-color: #eee;
+      border-right: 2px solid #ccc;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 2rem;
+    }
+
+    /* Optional: Hide scrollbar 
+    .slider-container::-webkit-scrollbar {
+      display: none;
+    }*/
+    .slider-container {
+      -ms-overflow-style: auto;
+      scrollbar-width: none;
+}
+.slide {
+background-size: cover;
+}
+#silde1 {
+  background-image: url(slide1.avif);
+}
+#silde2 {
+  background-image: url(slide2.avif);
+}
+#silde3{
+  background-image: url(slide3.avif);
+}
+#silde4 {
+
+  background-image: url(slide4.avif);
+}
+#silde5 {
+
+  background-image: url(slide5.avif);
+}
+#silde6 {
+
+  background-image: url(slide6.avif);
+}
+#silde7 {
+  background-image: url(slide7.avif);
+}
+#silde8 {
+background-image: url(slide8.avif);
+}
+#girlimg {
+  width: 100vw;
+  height: 90vh;
+  background-image: url(girl.png);
+  background-size: contain;
+  background-repeat: no-repeat;
+}
+#sports1 {
+  background-image: url(sports/sport1.png);
+}
+#sports2 {
+ background-image: url(sports/sport2.png); 
+}
+#sports3 {
+  background-image: url(sports/sport3.png);
+}
+#sports4 {
+  background-image: url(sports/sport4.png);
+}
+#sports5 {
+  background-image: url(sports/sport5.png);
+}
+#sports6 {
+  background-image: url(sports/sport6.png);
+}
+#sports7 {
+  background-image: url(sports/sport7.png);
+}
+/*FOOTER ELEMENT*/
+#footer4element {
+  height: fit-content;
+  display:flex ;
+}
+.boxing {
+  width: 25vw;
+  padding: 20px;
+  line-height: 1.8;
+}
+#horiFooter {
+  padding: 20px;
+}
